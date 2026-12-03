@@ -271,6 +271,7 @@
         <p>Meu endereço de email:</p>
         <div id="emailAddress" class="email-address">joaovictor.business2005@gmail.com</div>
         <button id="copyButton" class="copy-button">Copiar</button>
+        <p id="copyStatus" role="status"></p>
     </div>
 
     <script>
@@ -457,9 +458,11 @@
             const emailButton = document.getElementById('emailButton');
             const emailModal = document.getElementById('emailModal');
             const copyButton = document.getElementById('copyButton');
-            const emailAddress = document.getElementById('emailAddress').innerText;
+            const emailAddress = document.getElementById('emailAddress');
+            const copyStatus = document.getElementById('copyStatus');
 
             emailButton.addEventListener('click', () => {
+                copyStatus.textContent = '';
                 emailModal.classList.add('visible');
             });
 
@@ -469,17 +472,18 @@
                 }
             });
 
-            copyButton.addEventListener('click', () => {
-                const tempInput = document.createElement('textarea');
-                tempInput.value = emailAddress;
-                document.body.appendChild(tempInput);
-                tempInput.select();
-                document.execCommand('copy');
-                document.body.removeChild(tempInput);
-                copyButton.innerText = 'Copiado!';
-                setTimeout(() => {
-                    copyButton.innerText = 'Copiar';
-                }, 2000);
+            copyButton.addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText(emailAddress.textContent);
+                    copyStatus.textContent = 'Copiado!';
+                } catch {
+                    const range = document.createRange();
+                    range.selectNodeContents(emailAddress);
+                    const selection = window.getSelection();
+                    selection?.removeAllRanges();
+                    selection?.addRange(range);
+                    copyStatus.textContent = 'Não foi possível copiar. Copie o endereço selecionado.';
+                }
             });
         });
     </script>
