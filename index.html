@@ -322,20 +322,37 @@
             const langToggle = document.getElementById('lang-toggle');
             const skillsContainer = document.querySelector('#skills .grid');
             
-            let currentLang = localStorage.getItem('language') || 'pt';
-            let currentTheme = localStorage.getItem('theme') || 'dark';
+            function readPreference(key, allowed, fallback) {
+                try {
+                    const value = localStorage.getItem(key);
+                    return allowed.includes(value) ? value : fallback;
+                } catch {
+                    return fallback;
+                }
+            }
+
+            function savePreference(key, value) {
+                try {
+                    localStorage.setItem(key, value);
+                } catch {
+                    // A preferência ainda vale para esta visita.
+                }
+            }
+
+            let currentLang = readPreference('language', ['pt', 'en'], 'pt');
+            let currentTheme = readPreference('theme', ['light', 'dark'], 'dark');
 
             function applyTheme(theme) {
                 document.documentElement.setAttribute('data-theme', theme);
                 currentTheme = theme;
-                localStorage.setItem('theme', theme);
+                savePreference('theme', theme);
             }
 
             function applyLanguage(lang) {
                 document.documentElement.lang = lang;
                 currentLang = lang;
                 langToggle.textContent = lang.toUpperCase();
-                localStorage.setItem('language', lang);
+                savePreference('language', lang);
                 document.querySelectorAll('[data-lang]').forEach(el => {
                     const key = el.getAttribute('data-lang');
                     if (translations[lang][key]) {
