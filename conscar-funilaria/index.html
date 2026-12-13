@@ -1,21 +1,19 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Conscar Funilaria &amp; Pintura | São Mateus, São Paulo – SP</title>
-  <meta name="description" content="Conscar Funilaria & Pintura em São Mateus, São Paulo – SP (Av. Andrômeda, 311). Funilaria de precisão, pintura automotiva, martelinho de ouro, polimento e orçamento rápido por foto no WhatsApp." />
-  <meta name="robots" content="index, follow" />
+  <meta name="description" content="Conscar Funilaria & Pintura em São Mateus, São Paulo – SP (Av. Andrômeda, 311). Funilaria de precisão, pintura automotiva, martelinho de ouro, polimento e orçamento rápido por foto no WhatsApp.">
+  <meta name="robots" content="index, follow">
 
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Conscar Funilaria & Pintura" />
-  <meta property="og:title" content="Conscar Funilaria & Pintura | São Mateus, São Paulo – SP" />
-  <meta property="og:description" content="Restauração automotiva com acabamento de fábrica. Peça seu orçamento por foto direto no WhatsApp (11) 93755-8942." />
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Conscar Funilaria & Pintura">
+  <meta property="og:title" content="Conscar Funilaria & Pintura | São Mateus, São Paulo – SP">
+  <meta property="og:description" content="Restauração automotiva com acabamento de fábrica. Peça seu orçamento por foto direto no WhatsApp (11) 93755-8942.">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <script type="application/ld+json">
   {
@@ -46,47 +44,50 @@
 
   <style>
     :root {
-      --red: #e11d48;
-      --red-bright: #f43f5e;
-      --red-dark: #be123c;
-      --red-soft: rgba(225, 29, 72, 0.14);
-      --gold: #f59e0b;
-      --carbon: #090b10;
-      --carbon-2: #111520;
-      --carbon-3: #181e2c;
-      --surface: #ffffff;
-      --bg: #f6f7f9;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --red: #aa3c20;
+      --red-bright: #d6502d;
+      --red-dark: #7f240d;
+      --red-soft: #f5e0d5;
+      --gold: #ffad79;
+      --carbon: #181416;
+      --carbon-2: #222022;
+      --carbon-3: #302a2b;
+      --surface: #fffaf2;
+      --bg: #f5ebdd;
+      --text: #201a19;
+      --muted: #594942;
+      --border: #c6b2a2;
       --border-dark: rgba(255, 255, 255, 0.1);
       --wa: #25d366;
-      --ig: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-      --radius: 18px;
+      --ig: #ae2552;
+      --radius: 6px;
+      --display: "Arial Narrow", "Liberation Sans Narrow", system-ui, sans-serif;
       --shadow: 0 24px 60px rgba(9, 11, 16, 0.1);
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    [hidden] { display: none !important; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: system-ui, sans-serif;
       color: var(--text);
       background: var(--bg);
       line-height: 1.65;
-      overflow-x: hidden;
     }
-    h1, h2, h3, .display { font-family: "Barlow Condensed", "Plus Jakarta Sans", sans-serif; letter-spacing: 0.01em; }
+    h1, h2, h3, .display { font-family: var(--display); letter-spacing: -0.045em; }
     a { color: inherit; text-decoration: none; }
     a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 3px solid var(--red-bright);
+      outline: 3px solid var(--red);
       outline-offset: 2px;
     }
+    header :focus-visible, footer :focus-visible, .hero :focus-visible, .lightbox :focus-visible { outline-color: var(--gold); }
+    :target { scroll-margin-top: 86px; }
     .skip-link {
       position: absolute; left: -9999px; top: 8px; z-index: 200;
       background: var(--red); color: #fff; padding: 10px 16px; border-radius: 8px; font-weight: 700;
     }
     .skip-link:focus { left: 12px; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1360px; margin: 0 auto; padding: 0 clamp(16px, 4.2vw, 60px); }
 
     /* Progress Bar */
     .scroll-progress {
@@ -96,7 +97,7 @@
     }
 
     /* Topbar */
-    .topbar { background: #050608; color: #94a3b8; font-size: 0.78rem; border-bottom: 1px solid var(--border-dark); }
+    .topbar { background: var(--carbon); color: #c8bbb4; font-size: 0.78rem; border-bottom: 1px solid var(--border-dark); }
     .topbar-inner {
       display: flex; justify-content: space-between; align-items: center;
       gap: 16px; padding: 9px 0; flex-wrap: wrap;
@@ -111,26 +112,24 @@
     /* Header */
     header {
       position: sticky; top: 0; z-index: 80;
-      background: rgba(9, 11, 16, 0.92);
-      backdrop-filter: blur(14px);
+      background: var(--carbon);
       border-bottom: 1px solid var(--border-dark);
       color: #fff;
     }
     .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 20px; }
     .brand { display: flex; align-items: center; gap: 12px; }
     .brand-mark {
-      width: 44px; height: 44px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--red), var(--red-dark));
-      color: #fff; display: grid; place-items: center;
-      font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.4rem;
-      box-shadow: 0 8px 22px rgba(225, 29, 72, 0.38);
+      width: 44px; height: 44px; border-radius: var(--radius);
+      background: var(--gold);
+      color: var(--carbon); display: grid; place-items: center;
+      font-family: var(--display); font-weight: 850; font-size: 1.4rem;
     }
     .brand-text strong {
-      display: block; font-family: "Barlow Condensed", sans-serif;
+      display: block; font-family: var(--display);
       font-size: 1.5rem; font-weight: 800; letter-spacing: 0.04em; line-height: 0.95; color: #fff;
     }
     .brand-text span {
-      font-size: 0.68rem; font-weight: 700; color: #fda4af;
+      font-size: 0.68rem; font-weight: 700; color: var(--gold);
       text-transform: uppercase; letter-spacing: 0.16em;
     }
 
@@ -140,12 +139,12 @@
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 9px;
-      padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 0.88rem;
+      min-height: 44px; padding: 11px 16px; border-radius: var(--radius); font-weight: 750; font-size: 0.88rem;
       border: 1px solid transparent; cursor: pointer; transition: all 0.2s ease; font-family: inherit;
     }
     .btn-primary {
-      background: linear-gradient(135deg, var(--red), var(--red-bright));
-      color: #fff; box-shadow: 0 12px 28px rgba(225, 29, 72, 0.34);
+      background: var(--gold);
+      color: var(--carbon);
     }
     .btn-primary:hover { filter: brightness(1.08); transform: translateY(-2px); }
     .btn-wa {
@@ -174,25 +173,25 @@
     .hero {
       position: relative;
       background:
-        linear-gradient(125deg, rgba(6, 8, 12, 0.92) 0%, rgba(13, 17, 26, 0.84) 55%, rgba(22, 13, 20, 0.88) 100%),
-        url('https://images.pexels.com/photos/18136808/pexels-photo-18136808.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+        linear-gradient(105deg, #181416 8%, #181416ec 44%, #1814168f 100%),
+        url('images/18136808.webp') center/cover no-repeat;
       color: #fff;
-      padding: 74px 0 86px;
+      padding: clamp(2.8rem, 7vw, 7rem) 0;
+      border-bottom: 5px solid var(--gold);
     }
-    .hero-grid { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 44px; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 7px 14px; border-radius: 999px;
-      background: rgba(225, 29, 72, 0.16); border: 1px solid rgba(244, 63, 94, 0.42);
-      color: #fda4af; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 18px;
+      background: var(--carbon); border: 1px solid var(--gold);
+      color: var(--gold); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 18px;
     }
     .hero h1 {
-      font-size: clamp(2.8rem, 5.2vw, 4.35rem);
-      font-weight: 800; line-height: 0.98; text-transform: uppercase; margin-bottom: 18px;
+      font-size: clamp(2.6rem, 6vw, 6.2rem);
+      font-weight: 850; line-height: 0.94; margin-bottom: 18px; text-wrap: balance;
     }
     .hero h1 span {
-      background: linear-gradient(90deg, #f43f5e, #fb923c);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      color: var(--gold);
     }
     .hero-sub { color: #cbd5e1; font-size: 1rem; margin-bottom: 26px; max-width: 540px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
@@ -200,7 +199,7 @@
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
       padding-top: 24px; border-top: 1px solid var(--border-dark);
     }
-    .hero-stats strong { display: block; font-family: "Barlow Condensed", sans-serif; font-size: 1.9rem; font-weight: 800; color: #fff; line-height: 1; }
+    .hero-stats strong { display: block; font-family: var(--display); font-size: clamp(1.2rem, 3vw, 1.9rem); font-weight: 800; color: #fff; line-height: 1; }
     .hero-stats span { font-size: 0.76rem; color: #94a3b8; }
 
     /* Interactive Damage / Quote Estimator */
@@ -237,8 +236,9 @@
       display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
     }
     .quote-summary small { display: block; font-size: 0.7rem; color: var(--muted); font-weight: 700; text-transform: uppercase; }
-    .quote-summary strong { font-family: "Barlow Condensed", sans-serif; font-size: 1.35rem; font-weight: 800; color: var(--carbon); }
+    .quote-summary strong { font-family: var(--display); font-size: 1.35rem; font-weight: 800; color: var(--carbon); }
     .quote-tip { font-size: 0.75rem; color: var(--muted); margin-bottom: 14px; }
+    #send-quote-wa { width: 100%; }
 
     /* Trust Strip */
     .trust-strip { background: #fff; border-bottom: 1px solid var(--border); padding: 24px 0; }
@@ -252,7 +252,7 @@
     .trust-item span { font-size: 0.76rem; color: var(--muted); }
 
     /* Sections */
-    section { padding: 84px 0; }
+    section { padding: clamp(3.25rem, 7.5vw, 7rem) 0; }
     .section-white { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .section-dark { background: var(--carbon); color: #fff; }
     .section-head { max-width: 700px; margin-bottom: 42px; }
@@ -260,7 +260,8 @@
       display: inline-block; color: var(--red); font-size: 0.77rem; font-weight: 800;
       text-transform: uppercase; letter-spacing: 0.16em; margin-bottom: 6px;
     }
-    .section-head h2 { font-size: clamp(2.1rem, 3.6vw, 3.1rem); font-weight: 800; text-transform: uppercase; line-height: 1.04; margin-bottom: 10px; }
+    .section-head h2 { font-size: clamp(2.25rem, 5vw, 5.1rem); font-weight: 830; line-height: .96; margin-bottom: 14px; text-wrap: balance; }
+    .section-dark .kicker { color: var(--gold); }
     .section-head p { color: var(--muted); font-size: 0.96rem; }
     .section-dark .section-head p { color: #94a3b8; }
 
@@ -268,9 +269,8 @@
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 28px; transition: all 0.22s ease;
+      border-radius: var(--radius); border-top: 3px solid var(--red); padding: clamp(1rem, 3vw, 2rem);
     }
-    .card:hover { transform: translateY(-4px); border-color: var(--red); box-shadow: var(--shadow); }
     .icon-box {
       width: 52px; height: 52px; border-radius: 14px;
       background: var(--red-soft); color: var(--red);
@@ -287,7 +287,7 @@
     }
     .step-num {
       display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px;
-      background: var(--red); color: #fff; font-family: "Barlow Condensed", sans-serif; font-size: 1.2rem; font-weight: 800; margin-bottom: 14px;
+      background: var(--red); color: #fff; font-family: var(--display); font-size: 1.2rem; font-weight: 800; margin-bottom: 14px;
     }
     .step h3 { font-size: 1.35rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; }
     .step p { font-size: 0.86rem; color: #94a3b8; }
@@ -299,22 +299,24 @@
       background: var(--carbon-2); border: 1px solid var(--border);
       aspect-ratio: 4 / 3; cursor: pointer;
     }
-    .photo-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
-    .photo-card:hover img { transform: scale(1.07); }
+    .photo-card img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
+    .photo-card:hover img, .photo-card:focus-within img { transform: scale(1.05); }
+    .photo-open { position: absolute; inset: 0; width: 100%; border: 0; background: none; cursor: pointer; }
+    .photo-open:focus-visible { outline: 3px solid var(--gold); outline-offset: -5px; }
     .photo-overlay {
       position: absolute; inset: 0;
-      background: linear-gradient(180deg, transparent 40%, rgba(6, 8, 12, 0.9) 100%);
+      background: linear-gradient(180deg, transparent 35%, #181416f5 100%);
       display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; color: #fff;
     }
-    .photo-overlay small { color: #fda4af; font-weight: 800; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.1em; }
-    .photo-overlay strong { font-family: "Barlow Condensed", sans-serif; font-size: 1.3rem; font-weight: 800; text-transform: uppercase; line-height: 1.1; }
+    .photo-overlay small { color: var(--gold); font-weight: 800; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.1em; }
+    .photo-overlay strong { font-family: var(--display); font-size: 1.3rem; font-weight: 800; line-height: 1.1; }
 
     /* Lightbox */
     .lightbox {
-      position: fixed; inset: 0; z-index: 150; background: rgba(6, 8, 12, 0.94);
-      display: none; align-items: center; justify-content: center; padding: 24px;
+      inset: 0; margin: auto; padding: 24px; border: 0; background: transparent;
+      color: #fff; max-width: min(95vw, 900px); max-height: 95dvh;
     }
-    .lightbox.open { display: flex; }
+    .lightbox::backdrop { background: #181416f5; }
     .lightbox-box { max-width: 900px; width: 100%; text-align: center; }
     .lightbox-box img { max-height: 76vh; max-width: 100%; margin: 0 auto; border-radius: 14px; }
     .lightbox-cap { color: #e2e8f0; margin-top: 12px; font-weight: 600; }
@@ -329,17 +331,17 @@
 
     /* Instagram Reels Showcase */
     .ig-banner {
-      background:
-        radial-gradient(circle at 88% 20%, rgba(220, 39, 67, 0.35), transparent 46%),
-        linear-gradient(135deg, #10131c 0%, #191322 100%);
-      border: 1px solid var(--border-dark); border-radius: 26px; padding: 38px; color: #fff;
+      background: var(--carbon); border: 1px solid var(--border-dark);
+      border-radius: var(--radius); padding: clamp(1rem, 4vw, 2.5rem); color: #fff;
       display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center;
     }
     .ig-banner h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); font-weight: 800; text-transform: uppercase; line-height: 1.04; margin: 10px 0 12px; }
     .ig-banner p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 22px; }
+    .ig-banner .kicker { color: var(--gold); }
+    .ig-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .reel-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
     .reel-tile {
-      position: relative; aspect-ratio: 9 / 14; border-radius: 16px; overflow: hidden;
+      position: relative; aspect-ratio: 9 / 14; border-radius: var(--radius); overflow: hidden;
       background: #0d1018;
       border: 1px solid rgba(255, 255, 255, 0.16);
       padding: 14px; display: flex; flex-direction: column; justify-content: space-between;
@@ -362,7 +364,7 @@
       box-shadow: 0 8px 20px rgba(0,0,0,0.4);
     }
     .reel-tag { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: #fda4af; }
-    .reel-title { font-family: "Barlow Condensed", sans-serif; font-size: 1.12rem; font-weight: 800; line-height: 1.1; }
+    .reel-title { font-family: var(--display); font-size: 1.12rem; font-weight: 800; line-height: 1.1; }
 
     /* FAQ */
     .faq-list { display: grid; gap: 12px; max-width: 860px; }
@@ -372,6 +374,7 @@
       padding: 19px 22px; text-align: left; font: inherit; font-weight: 700; font-size: 0.94rem;
       display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer;
     }
+    .faq-btn:focus-visible { outline-offset: -4px; }
     .faq-btn .plus { color: var(--red); font-size: 1.35rem; transition: transform 0.2s; }
     .faq-item.open .faq-btn .plus { transform: rotate(45deg); }
     .faq-panel { display: none; padding: 0 22px 19px; color: var(--muted); font-size: 0.9rem; }
@@ -387,7 +390,9 @@
     .info-card small { display: block; color: var(--red); font-weight: 800; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.1em; }
     .info-card strong { display: block; font-size: 1.02rem; color: var(--carbon); }
     .info-card span { font-size: 0.85rem; color: var(--muted); }
-    .map-frame { width: 100%; height: 230px; border: 1px solid var(--border); border-radius: 16px; }
+    .info-card .icon-box { margin: 0; width: 44px; height: 44px; flex-shrink: 0; }
+    .map-frame { width: 100%; height: 230px; border: 1px solid var(--border); border-radius: var(--radius); }
+    #show-map { justify-self: start; }
 
     form {
       background: #fff; border: 1px solid var(--border); border-radius: 22px;
@@ -402,7 +407,8 @@
 
     footer { background: var(--carbon); color: #94a3b8; padding: 48px 0 60px; font-size: 0.85rem; }
     .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center; }
-    .social-row { display: flex; gap: 10px; }
+    .footer-grid > div > strong { color: #fff; font-size: 1.05rem; }
+    .social-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .social-btn {
       padding: 9px 15px; border-radius: 999px; background: rgba(255,255,255,0.08);
       color: #fff; font-size: 0.82rem; font-weight: 700; transition: 0.2s;
@@ -423,20 +429,30 @@
     }
     .mobile-bar a { flex: 1; padding: 11px 12px; font-size: 0.85rem; }
 
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.5s ease, transform 0.5s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .hero h1 { animation: settle .55s ease-out; }
+    @keyframes settle { from { opacity: .75; transform: translateY(8px); } }
     @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
       html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .scroll-progress { display: none; }
     }
 
-    @media (max-width: 980px) {
-      .hero-grid, .trust-grid, .grid-3, .gallery-grid, .steps, .ig-banner, .contact-grid, .form-row { grid-template-columns: 1fr; }
+    @media (max-width: 1020px) {
+      .hero-grid, .ig-banner, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+      .trust-grid, .grid-3, .gallery-grid, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .nav-links, .nav-cta, .topbar, .fab-wa { display: none; }
       .menu-btn { display: inline-flex; }
       .hero { padding: 48px 0 58px; }
       .mobile-bar { display: flex; }
       body { padding-bottom: 68px; }
+    }
+    @media (max-width: 37rem) {
+      .grid-3, .gallery-grid, .form-row { grid-template-columns: minmax(0, 1fr); }
+      .reel-cards { grid-template-columns: minmax(0, 1fr); }
+      .reel-tile { aspect-ratio: 2 / 1; }
+      .quote-card, form { padding: 16px; }
+      .seg-btn, .chip, .menu-btn { min-height: 44px; }
+      .step { padding: 12px; }
     }
   </style>
 </head>
@@ -453,7 +469,7 @@
       </div>
       <div class="topbar-group">
         <a href="https://www.instagram.com/conscar_oficina/reels/" target="_blank" rel="noopener noreferrer">@conscar_oficina</a>
-        <a href="tel:+5511937558942"><strong>(11) 93755-8942</strong></a>
+        <a href="tel:+5511937558942"><strong>(11)&nbsp;93755&#8209;8942</strong></a>
       </div>
     </div>
   </div>
@@ -461,8 +477,8 @@
   <!-- Header -->
   <header>
     <div class="container nav">
-      <a href="#conteudo" class="brand" aria-label="Conscar Funilaria & Pintura - Início">
-        <span class="brand-mark">CC</span>
+      <a href="#conteudo" class="brand">
+        <span class="brand-mark" aria-hidden="true">CC</span>
         <span class="brand-text">
           <strong>CONSCAR</strong>
           <span>Funilaria &amp; Pintura</span>
@@ -497,7 +513,7 @@
     </div>
   </header>
 
-  <main id="conteudo">
+  <main id="conteudo" tabindex="-1">
     <!-- Hero + Interactive Quote Builder -->
     <section class="hero">
       <div class="container hero-grid">
@@ -555,7 +571,7 @@
             <button type="button" class="seg-btn" data-val="Polimento / Estética">Estética</button>
           </div>
 
-          <div class="quote-summary">
+          <div class="quote-summary" role="status">
             <div>
               <small>Peças selecionadas</small>
               <strong id="out-parts">1 peça</strong>
@@ -567,7 +583,7 @@
           </div>
 
           <p class="quote-tip">Clique abaixo para enviar seu resumo no WhatsApp da Conscar e anexar as fotos do dano.</p>
-          <button type="button" id="send-quote-wa" class="btn btn-primary" style="width:100%;">
+          <button type="button" id="send-quote-wa" class="btn btn-primary">
             Solicitar Orçamento Agora no WhatsApp →
           </button>
         </aside>
@@ -599,48 +615,48 @@
     <!-- Services -->
     <section id="servicos" class="section-white">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="kicker">Nossos Serviços</span>
           <h2>Especialistas em cada detalhe da carroceria</h2>
           <p>Do pequeno risco de estacionamento à restauração completa pós-colisão, tratamos seu carro com rigor técnico.</p>
         </div>
         <div class="grid-3">
-          <article class="card reveal">
+          <article class="card">
             <div class="icon-box">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <h3>Funilaria Artesanal &amp; Pesada</h3>
             <p>Desamassamento, recuperação estrutural e alinhamento preciso de portas, capôs, laterais e colunas preservando os vincos originais.</p>
           </article>
-          <article class="card reveal">
+          <article class="card">
             <div class="icon-box">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
             </div>
             <h3>Pintura Automotiva &amp; Retoques</h3>
             <p>Preparação cuidadosa, acerto de cor sob código original da montadora e verniz de alto brilho sem diferença de tonalidade.</p>
           </article>
-          <article class="card reveal">
+          <article class="card">
             <div class="icon-box">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="3"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
             </div>
             <h3>Recuperação de Para-choques</h3>
             <p>Solda plástica reforçada, correção de trincas e pintura completa de para-choques — economizando em relação à troca da peça.</p>
           </article>
-          <article class="card reveal">
+          <article class="card">
             <div class="icon-box">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
             </div>
             <h3>Martelinho de Ouro</h3>
             <p>Remoção de pequenos amassados sem necessidade de repintura, mantendo a originalidade e o valor de revenda do veículo.</p>
           </article>
-          <article class="card reveal">
+          <article class="card">
             <div class="icon-box">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 9 22 9.5 16.5 14 18 21 12 17.5 6 21 7.5 14 2 9.5 9 9 12 2"/></svg>
             </div>
             <h3>Polimento Técnico &amp; Cristalização</h3>
             <p>Remoção de riscos superficiais, marcas de lavagem e oxidação, devolvendo profundidade de cor e proteção duradoura ao verniz.</p>
           </article>
-          <article class="card reveal">
+          <article class="card">
             <div class="icon-box">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
@@ -654,28 +670,28 @@
     <!-- Process -->
     <section id="processo" class="section-dark">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="kicker">Transparência do Início ao Fim</span>
           <h2>Como funciona na Conscar</h2>
           <p>Sem surpresas no orçamento e com você acompanhando a transformação do seu carro.</p>
         </div>
         <div class="steps">
-          <div class="step reveal">
+          <div class="step">
             <span class="step-num">01</span>
             <h3>Orçamento por Foto</h3>
             <p>Envie fotos da peça no WhatsApp (11) 93755-8942 ou passe na oficina para avaliação rápida e sem compromisso.</p>
           </div>
-          <div class="step reveal">
+          <div class="step">
             <span class="step-num">02</span>
             <h3>Funilaria &amp; Preparação</h3>
             <p>Recuperamos a chapa, alinhamos folgas e preparamos a superfície com lixamento e primer de alta aderência.</p>
           </div>
-          <div class="step reveal">
+          <div class="step">
             <span class="step-num">03</span>
             <h3>Pintura &amp; Verniz</h3>
             <p>Aplicação controlada com acerto exato da tonalidade original e acabamento em verniz de alta resistência.</p>
           </div>
-          <div class="step reveal">
+          <div class="step">
             <span class="step-num">04</span>
             <h3>Polimento &amp; Entrega</h3>
             <p>Inspeção final sob iluminação técnica, polimento de brilho e entrega do veículo pronto para rodar.</p>
@@ -687,34 +703,34 @@
     <!-- Visual Gallery -->
     <section id="galeria">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="kicker">Padrão de Acabamento</span>
           <h2>Estrutura, pintura e brilho de estúdio</h2>
           <p>Clique em qualquer foto para ampliar e conferir o cuidado em cada etapa da funilaria, pintura e polimento.</p>
         </div>
         <div class="gallery-grid">
-          <figure class="photo-card reveal" data-title="Pintura Automotiva de Precisão — Acabamento de Fábrica">
-            <img loading="lazy" src="https://images.pexels.com/photos/14615263/pexels-photo-14615263.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Pintura automotiva com pistola de alta precisão" />
+          <figure class="photo-card" data-title="Pintura Automotiva de Precisão — Acabamento de Fábrica">
+            <img loading="lazy" src="images/14615263.webp" width="800" height="533" alt="Pintura automotiva com pistola de alta precisão">
             <figcaption class="photo-overlay"><small>Pintura</small><strong>Colorimetria &amp; Pistola de Precisão</strong></figcaption>
           </figure>
-          <figure class="photo-card reveal" data-title="Recuperação e Pintura de Para-choques">
-            <img loading="lazy" src="https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Técnico realizando pintura de para-choque automotivo" />
+          <figure class="photo-card" data-title="Recuperação e Pintura de Para-choques">
+            <img loading="lazy" src="images/30250199.webp" width="800" height="1200" alt="Técnico realizando pintura de para-choque automotivo">
             <figcaption class="photo-overlay"><small>Para-choques</small><strong>Recuperação &amp; Pintura Completa</strong></figcaption>
           </figure>
-          <figure class="photo-card reveal" data-title="Polimento Técnico e Espelhamento">
-            <img loading="lazy" src="https://images.pexels.com/photos/14615262/pexels-photo-14615262.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Polimento técnico em carroceria automotiva" />
+          <figure class="photo-card" data-title="Polimento Técnico e Espelhamento">
+            <img loading="lazy" src="images/14615262.webp" width="800" height="533" alt="Polimento técnico em carroceria automotiva">
             <figcaption class="photo-overlay"><small>Estética</small><strong>Polimento Técnico &amp; Espelhamento</strong></figcaption>
           </figure>
-          <figure class="photo-card reveal" data-title="Cristalização e Brilho Profundo em Verniz">
-            <img loading="lazy" src="https://images.pexels.com/photos/5233259/pexels-photo-5233259.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Acabamento espelhado em pintura preta" />
+          <figure class="photo-card" data-title="Cristalização e Brilho Profundo em Verniz">
+            <img loading="lazy" src="images/5233259.webp" width="800" height="530" alt="Acabamento espelhado em pintura preta">
             <figcaption class="photo-overlay"><small>Cristalização</small><strong>Brilho Profundo &amp; Proteção UV</strong></figcaption>
           </figure>
-          <figure class="photo-card reveal" data-title="Aplicação de Verniz Alto Sólido">
-            <img loading="lazy" src="https://images.pexels.com/photos/6870314/pexels-photo-6870314.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Aplicação profissional de verniz automotivo" />
+          <figure class="photo-card" data-title="Aplicação de Verniz Alto Sólido">
+            <img loading="lazy" src="images/6870314.webp" width="800" height="1200" alt="Aplicação profissional de verniz automotivo">
             <figcaption class="photo-overlay"><small>Acabamento</small><strong>Verniz Alto Sólido &amp; Uniformidade</strong></figcaption>
           </figure>
-          <figure class="photo-card reveal" data-title="Funilaria e Preparação Estrutural">
-            <img loading="lazy" src="https://images.pexels.com/photos/29960489/pexels-photo-29960489.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Equipe em funilaria e preparação de carroceria" />
+          <figure class="photo-card" data-title="Funilaria e Preparação Estrutural">
+            <img loading="lazy" src="images/29960489.webp" width="800" height="533" alt="Equipe em funilaria e preparação de carroceria">
             <figcaption class="photo-overlay"><small>Funilaria</small><strong>Alinhamento &amp; Preparação Técnica</strong></figcaption>
           </figure>
         </div>
@@ -724,15 +740,15 @@
     <!-- Instagram Reels Showcase -->
     <section id="reels" class="section-white">
       <div class="container">
-        <div class="ig-banner reveal">
+        <div class="ig-banner">
           <div>
-            <span class="kicker" style="color:#fda4af;">@conscar_oficina no Instagram</span>
+            <span class="kicker">@conscar_oficina no Instagram</span>
             <h2>Veja nossos Reels de Antes &amp; Depois na prática</h2>
             <p>
               Acompanhe o dia a dia da nossa oficina em São Mateus: carros recuperados, pintura impecável,
               polimento espelhado e bastidores reais direto no nosso perfil oficial.
             </p>
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <div class="ig-actions">
               <a href="https://www.instagram.com/conscar_oficina/reels/" target="_blank" rel="noopener noreferrer" class="btn btn-ig">
                 Assistir Reels no Instagram →
               </a>
@@ -744,19 +760,19 @@
 
           <div class="reel-cards">
             <a class="reel-tile" href="https://www.instagram.com/conscar_oficina/reels/" target="_blank" rel="noopener noreferrer">
-              <img loading="lazy" src="https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Reels Funilaria Conscar" />
+              <img loading="lazy" src="images/30250199.webp" width="800" height="1200" alt="">
               <span class="reel-tag">Reels</span>
               <span class="reel-play">▶</span>
               <span class="reel-title">Antes &amp; Depois de Funilaria</span>
             </a>
             <a class="reel-tile" href="https://www.instagram.com/conscar_oficina/reels/" target="_blank" rel="noopener noreferrer">
-              <img loading="lazy" src="https://images.pexels.com/photos/35149470/pexels-photo-35149470.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Reels Pintura e Polimento Conscar" />
+              <img loading="lazy" src="images/35149470.webp" width="800" height="1200" alt="">
               <span class="reel-tag">Reels</span>
               <span class="reel-play">▶</span>
               <span class="reel-title">Pintura &amp; Brilho de Fábrica</span>
             </a>
             <a class="reel-tile" href="https://www.instagram.com/conscar_oficina/reels/" target="_blank" rel="noopener noreferrer">
-              <img loading="lazy" src="https://images.pexels.com/photos/7154633/pexels-photo-7154633.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Reels Bastidores Conscar" />
+              <img loading="lazy" src="images/7154633.webp" width="800" height="533" alt="">
               <span class="reel-tag">Reels</span>
               <span class="reel-play">▶</span>
               <span class="reel-title">Bastidores da Oficina</span>
@@ -769,7 +785,7 @@
     <!-- FAQ -->
     <section id="duvidas">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="kicker">Dúvidas Frequentes</span>
           <h2>Perguntas comuns dos nossos clientes</h2>
         </div>
@@ -809,7 +825,7 @@
     <!-- Contact & Map -->
     <section id="contato" class="section-white">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="kicker">Venha nos Visitar</span>
           <h2>Localização e contato direto</h2>
           <p>Traga seu veículo para avaliação presencial ou agilize o atendimento pelo formulário abaixo.</p>
@@ -817,17 +833,17 @@
         <div class="contact-grid">
           <div class="info-stack">
             <div class="info-card">
-              <div class="icon-box" style="margin:0; width:44px; height:44px; flex-shrink:0;">
+              <div class="icon-box">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </div>
               <div>
                 <small>WhatsApp e Telefone</small>
-                <a href="tel:+5511937558942"><strong>(11) 93755-8942</strong></a>
+                <a href="tel:+5511937558942"><strong>(11)&nbsp;93755&#8209;8942</strong></a>
                 <span>Segunda a Sexta: 9h às 19h</span>
               </div>
             </div>
             <div class="info-card">
-              <div class="icon-box" style="margin:0; width:44px; height:44px; flex-shrink:0;">
+              <div class="icon-box">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
               <div>
@@ -836,18 +852,22 @@
                 <span>Cidade Satélite Santa Bárbara, São Paulo – SP • CEP 08330-410</span>
               </div>
             </div>
-            <iframe class="map-frame" title="Mapa Conscar Funilaria & Pintura - Av. Andrômeda, 311" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20Andr%C3%B4meda%2C%20311%20-%20Cidade%20Sat%C3%A9lite%20Santa%20B%C3%A1rbara%2C%20S%C3%A3o%20Paulo%20-%20SP&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+            <button type="button" class="btn btn-outline" id="show-map" aria-controls="map" aria-expanded="false" hidden>Carregar mapa do Google</button>
+            <div id="map" hidden></div>
+            <template id="map-template">
+              <iframe class="map-frame" title="Mapa Conscar Funilaria &amp; Pintura - Av. Andrômeda, 311" referrerpolicy="no-referrer" src="https://maps.google.com/maps?q=Av.%20Andr%C3%B4meda%2C%20311%20-%20Cidade%20Sat%C3%A9lite%20Santa%20B%C3%A1rbara%2C%20S%C3%A3o%20Paulo%20-%20SP&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+            </template>
           </div>
 
           <form id="contact-form">
             <div class="form-row">
               <label>
                 Seu nome
-                <input type="text" id="c-nome" placeholder="Ex.: Lucas Ferreira" required />
+                <input type="text" id="c-nome" placeholder="Ex.: Lucas Ferreira" required>
               </label>
               <label>
                 Modelo e ano do carro
-                <input type="text" id="c-carro" placeholder="Ex.: Onix 2022 Prata" required />
+                <input type="text" id="c-carro" placeholder="Ex.: Onix 2022 Prata" required>
               </label>
             </div>
             <label>
@@ -874,7 +894,7 @@
   <footer>
     <div class="container footer-grid">
       <div>
-        <strong style="color:#fff; font-size:1.05rem;">CONSCAR FUNILARIA &amp; PINTURA</strong>
+        <strong>CONSCAR FUNILARIA &amp; PINTURA</strong>
         <div>Av. Andrômeda, 311 • São Mateus, São Paulo – SP • CEP 08330-410 • (11) 93755-8942</div>
       </div>
       <div class="social-row">
@@ -886,15 +906,15 @@
   </footer>
 
   <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
     <button type="button" class="lb-ctrl lb-close" id="lightbox-close" aria-label="Fechar foto">✕</button>
     <button type="button" class="lb-ctrl lb-prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
     <button type="button" class="lb-ctrl lb-next" id="lightbox-next" aria-label="Próxima foto">›</button>
     <div class="lightbox-box">
-      <img id="lightbox-img" src="" alt="" />
-      <p class="lightbox-cap" id="lightbox-cap"></p>
+      <img id="lightbox-img" src="images/14615263.webp" alt="">
+      <p class="lightbox-cap" id="lightbox-cap" aria-live="polite"></p>
     </div>
-  </div>
+  </dialog>
 
   <a href="https://wa.me/5511937558942?text=Ol%C3%A1%20Conscar!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="fab-wa">
     WhatsApp (11) 93755-8942
@@ -918,9 +938,21 @@
     function setMenu(open) {
       mobileMenu.classList.toggle('open', open);
       menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
     }
     menuBtn.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
-    mobileMenu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    mobileMenu.addEventListener('click', (event) => {
+      const link = event.target.closest('a');
+      if (!link) return;
+      if (link.hash) {
+        const target = document.querySelector(link.hash);
+        target.tabIndex = -1;
+        target.focus({ preventScroll: true });
+      } else {
+        menuBtn.focus();
+      }
+      setMenu(false);
+    });
     // Lightbox for Gallery
     const photoCards = Array.from(document.querySelectorAll('.photo-card'));
     const lightbox = document.getElementById('lightbox');
@@ -934,22 +966,33 @@
       lbImg.src = card.querySelector('img').src;
       lbImg.alt = card.dataset.title;
       lbCap.textContent = `${card.dataset.title} (${lbIdx + 1}/${photoCards.length})`;
-      lightbox.classList.add('open');
+      if (!lightbox.open) lightbox.showModal();
     }
-    function closeLb() { lightbox.classList.remove('open'); }
-    photoCards.forEach((c, i) => c.addEventListener('click', () => openLb(i)));
+    function closeLb() { lightbox.close(); }
+    photoCards.forEach((card, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'photo-open';
+      button.setAttribute('aria-label', `Ampliar: ${card.dataset.title}`);
+      button.setAttribute('aria-haspopup', 'dialog');
+      button.addEventListener('click', () => openLb(i));
+      card.append(button);
+    });
     document.getElementById('lightbox-close').addEventListener('click', closeLb);
     document.getElementById('lightbox-prev').addEventListener('click', () => openLb(lbIdx - 1));
     document.getElementById('lightbox-next').addEventListener('click', () => openLb(lbIdx + 1));
     lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLb(); });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        if (mobileMenu.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
-        if (lightbox.classList.contains('open')) closeLb();
-      } else if (lightbox.classList.contains('open')) {
-        if (e.key === 'ArrowLeft') openLb(lbIdx - 1);
-        if (e.key === 'ArrowRight') openLb(lbIdx + 1);
+      if (e.key === 'Escape' && !lightbox.open && mobileMenu.classList.contains('open')) {
+        setMenu(false);
+        menuBtn.focus();
+      }
+    });
+    lightbox.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        e.preventDefault();
+        openLb(lbIdx + (e.key === 'ArrowLeft' ? -1 : 1));
       }
     });
 
@@ -968,29 +1011,30 @@
       document.getElementById('out-days').textContent = days;
     }
 
-    document.querySelectorAll('#veh-type .seg-btn').forEach((b) => {
-      b.addEventListener('click', () => {
-        document.querySelectorAll('#veh-type .seg-btn').forEach((x) => x.classList.remove('active'));
-        b.classList.add('active');
-        vehType = b.dataset.val;
-        updateQuoteSummary();
+    function setupChoice(group, setValue) {
+      const buttons = document.querySelectorAll(`#${group} .seg-btn`);
+      buttons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button.classList.contains('active')));
+        button.addEventListener('click', () => {
+          buttons.forEach(option => {
+            option.classList.toggle('active', option === button);
+            option.setAttribute('aria-pressed', String(option === button));
+          });
+          setValue(button.dataset.val);
+          updateQuoteSummary();
+        });
       });
-    });
-
-    document.querySelectorAll('#srv-type .seg-btn').forEach((b) => {
-      b.addEventListener('click', () => {
-        document.querySelectorAll('#srv-type .seg-btn').forEach((x) => x.classList.remove('active'));
-        b.classList.add('active');
-        srvType = b.dataset.val;
-        updateQuoteSummary();
-      });
-    });
+    }
+    setupChoice('veh-type', value => { vehType = value; });
+    setupChoice('srv-type', value => { srvType = value; });
 
     document.querySelectorAll('#part-chips .chip').forEach((c) => {
+      c.setAttribute('aria-pressed', String(selectedParts.has(c.dataset.part)));
       c.addEventListener('click', () => {
         const part = c.dataset.part;
         if (selectedParts.has(part)) { selectedParts.delete(part); c.classList.remove('selected'); }
         else { selectedParts.add(part); c.classList.add('selected'); }
+        c.setAttribute('aria-pressed', String(selectedParts.has(part)));
         updateQuoteSummary();
       });
     });
@@ -1020,11 +1064,17 @@
       window.open(`https://wa.me/5511937558942?text=${msg}`, '_blank', 'noopener,noreferrer');
     });
 
-    // Scroll reveal
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    const map = document.getElementById('map');
+    const mapButton = document.getElementById('show-map');
+    mapButton.hidden = false;
+    mapButton.addEventListener('click', () => {
+      if (!map.firstElementChild) {
+        map.append(document.getElementById('map-template').content.cloneNode(true));
+      }
+      map.hidden = !map.hidden;
+      mapButton.setAttribute('aria-expanded', String(!map.hidden));
+      mapButton.textContent = map.hidden ? 'Mostrar mapa do Google' : 'Ocultar mapa do Google';
+    });
   </script>
 </body>
 </html>
